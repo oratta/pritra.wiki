@@ -17,6 +17,6 @@
 ![image](https://user-images.githubusercontent.com/622530/62592700-12a59400-b90f-11e9-9617-108af57aeea8.png)
 
 
-### カレンダービュー
+### カレンダービュー(MVPではない)
 
 ![image](https://user-images.githubusercontent.com/622530/62588153-ac654500-b8ff-11e9-8321-7a30630a9579.png)
