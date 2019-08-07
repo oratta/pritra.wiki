@@ -12,6 +12,11 @@
 ![image](https://user-images.githubusercontent.com/622530/62588138-9ce5fc00-b8ff-11e9-9dac-6a9d55ac0202.png)
 
 
+### アチーブメントビュー
+
+![image](https://user-images.githubusercontent.com/622530/62592700-12a59400-b90f-11e9-9617-108af57aeea8.png)
+
+
 ### カレンダービュー
 
 ![image](https://user-images.githubusercontent.com/622530/62588153-ac654500-b8ff-11e9-8321-7a30630a9579.png)
