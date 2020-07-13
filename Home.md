@@ -1,2 +1,2 @@
-Welcome to the pritra wiki!
-[[MVP]]
+* [[MVP]]
+* [[How to Deploy]]
