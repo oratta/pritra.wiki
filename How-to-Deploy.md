@@ -2,6 +2,7 @@
 
 デプロイ作業者は以下のルールを守ってください
 * production環境へのデプロイ前にstaging環境で動作確認をする
+    * 執筆時点ではstaging環境の構築がされていないので要対応 #9
 * production環境でcomposer-install, migrateオプションを実施するときはサービスメンテナンスを実施する
 
 ## スクリプトの使い方
@@ -31,11 +32,7 @@ $ php artisan deploy:script production "php artisan migrate:refresh --seed"
 #### ソースコードのデプロイ
 
 ```
-# composer installを実行する
-# migrateを実行する
-# staging環境で実施
-$ php artisan deploy staging --composer-install --migrate
-```
+$ php artisan deploy production --composer-install
 
 ### スクリプトが動かない人向け
 
