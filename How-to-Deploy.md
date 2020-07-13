@@ -19,6 +19,14 @@ DROPBOX_TOKEN=adfajd;lfkajd;flkajd;flakdjfalkdjfl;adfja;dlkfj;ljkjf
 DROPBOX_PATH=/Backup/db/
 ```
 
+#### [注意]本番DBのリセット
+
+deploy:scriptを使って本番環境でスクリプトを実行します
+
+```
+$ php artisan deploy:script production "php artisan migrate:refresh --seed"
+```
+
 #### ソースコードのデプロイ
 
 ```
