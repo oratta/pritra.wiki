@@ -12,3 +12,7 @@
 # staging環境で実施
 $ php artisan deploy staging --composer-install --migrate
 ```
+
+### スクリプトが動かない人向け
+
+* 各スクリプトは、開発用配布環境のworkspace上の設定が前提になっているので、ローカル環境で動作しないときは、開発用配布環境を使ってみてください。
