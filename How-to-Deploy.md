@@ -33,6 +33,7 @@ $ php artisan deploy:script production "php artisan migrate:refresh --seed"
 
 ```
 $ php artisan deploy production --composer-install
+```
 
 ### スクリプトが動かない人向け
 
