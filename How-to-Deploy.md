@@ -6,6 +6,21 @@
 
 ## スクリプトの使い方
 
+#### DBのバックアップ
+
+Dropboxに本番DBのバックアップを取ります
+```
+$ php artisan db:backup
+```
+Dropboxの外部アプリ連携の設定が必要です。
+本番環境の .envファイルに以下の設定が必要です。
+```
+DROPBOX_TOKEN=adfajd;lfkajd;flkajd;flakdjfalkdjfl;adfja;dlkfj;ljkjf
+DROPBOX_PATH=/Backup/db/
+```
+
+#### ソースコードのデプロイ
+
 ```
 # composer installを実行する
 # migrateを実行する
