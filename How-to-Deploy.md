@@ -21,7 +21,8 @@ DROPBOX_PATH=/Backup/db/
 
 #### [注意]本番DBのリセット
 
-deploy:scriptを使って本番環境でスクリプトを実行します
+deploy:scriptを使って本番環境でスクリプトを実行できます。  
+デプロイ前に本番環境のDBをリフレッシュする場合は以下のように実行します
 
 ```
 $ php artisan deploy:script production "php artisan migrate:refresh --seed"
