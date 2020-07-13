@@ -2,7 +2,7 @@
 
 デプロイ作業者は以下のルールを守ってください
 * production環境へのデプロイ前にstaging環境で動作確認をする
-    * 執筆時点ではstaging環境の構築がされていないので要対応 #9
+    * 執筆時点ではstaging環境の構築がされていないので要対応 [#9](/oratta/pritra/issue/9)
 * production環境でcomposer-install, migrateオプションを実施するときはサービスメンテナンスを実施する
 
 ## スクリプトの使い方
