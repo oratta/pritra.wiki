@@ -12,6 +12,25 @@ laradockをclone
 $ git clone https://github.com/LaraDock/laradock.git
 ```
 
+pritraのリポジトリをクローン
+```
+$ git clone https://github.com/oratta/pritra.git
+```
+
+```
+$ cd $BASE_DIR
+$ tree -L 1 .
+.
+├── laradock
+└── pritra
+```
+
+laradockのコンテナ起動
+
+```
+$ docker-compose up -d nginx mysql
+```
+
 ## edit /etc/hosts
 
 ```
