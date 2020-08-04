@@ -1,0 +1,2 @@
+* install docker desctop
+    * https://hub.docker.com/editions/community/docker-ce-desktop-mac/
