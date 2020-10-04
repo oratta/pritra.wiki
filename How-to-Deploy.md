@@ -39,9 +39,12 @@ $ php artisan deploy production --composer-install
 
 * 各スクリプトは、開発用配布環境のworkspace上の設定が前提になっているので、ローカル環境で動作しないときは、開発用配布環境を使ってみてください。
 
-### deploy 
+### deploy log
+
+#### exec deploy script
 
 ```
+$ cd $PROJECT_HOME
 $ php artisan deploy production --composer-install
 ^ "exec./vendor/bin/dep deploy production"
 >> input Enter
@@ -282,6 +285,16 @@ Are you sure you want to continue connecting (yes/no)? yes
 Enter passphrase for key '/xxxxxxxx/.ssh/id_rsa': 
 Configuration cache cleared!
 Configuration cached successfully!
+```
 
+#### manual script
+
+```
+local:$ ssh server
+server:$ cd pritra/laradock
+server:$ sudo docker-compose exec workspace bash
+laradock:$ cd product/current
+laradock:$ npm install
+laradock:$ npm run prod
 
 ```
